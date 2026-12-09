@@ -14,7 +14,7 @@ on an interactive map.**
 ![Express](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-maps-199900?logo=leaflet&logoColor=white)
-![Views](https://hits.sh/github.com/Wolfi-OwO/alpinfex.svg?label=views&color=2f6f9f)
+![Views](https://www.woofi-developments.at/api/views/alpinfex.svg)
 
 </div>
 
